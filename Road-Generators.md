@@ -20,3 +20,5 @@ The conversion tool is based one invariant in the intersections: **no two incide
 The process is shown here:
 ![](https://github.com/AugmentedDesignLab/junction-art/blob/master/docs/images/direction-intersection-all.PNG)
 
+So, the direction intersection has only 4 properties each saving a reference to one direction quadrant. Each direction quadrant has two properties to save the number of incoming and the number of outgoing lanes.
+
