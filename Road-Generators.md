@@ -14,3 +14,5 @@
 ## Direction Intersection:
 
 A direction intersection is defined by four direction quadrants (top is North, left is West, bot is South, right is East). An incident road is placed in a direction quadrant based on the outgoing heading at the incident point.
+
+The conversion tool is based one invariant in the intersections: **no two incident roads ever overlap.**
