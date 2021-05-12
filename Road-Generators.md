@@ -28,4 +28,6 @@ This is a sample grid of (500m X 500m) and each cell is (100m X 100m). Initially
 ![](https://github.com/AugmentedDesignLab/junction-art/blob/master/docs/images/grid.PNG)
 
 
+## 4. Apply WFC
 
+Shannon entropy: higher the entropy, higher the uncertainty. In this case, we tag entropy to each of the cell. At some point during the map generation process, some cells have elements assigned, and some still empty. A cell with an element puts some constraints on its adjacent cell. So, the cell reduces entropy (==uncertainty) of it's adjacent cells.
