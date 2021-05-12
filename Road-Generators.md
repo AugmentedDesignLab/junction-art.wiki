@@ -11,7 +11,7 @@
 7. Connect incident roads based on their placement on the direction quadrant
 
 
-## Direction Intersection:
+## 2. Intersections -> Direction Intersections:
 
 A direction intersection is defined by four direction quadrants (top is North, left is West, bot is South, right is East). An incident road is placed in a direction quadrant based on the outgoing heading at the incident point. Headings are calculated counter-clockwise from East.
 
@@ -21,4 +21,11 @@ The process is shown here:
 ![](https://github.com/AugmentedDesignLab/junction-art/blob/master/docs/images/direction-intersection-all.PNG)
 
 So, the direction intersection has only 4 properties each saving a reference to one direction quadrant. Each direction quadrant has two properties to save the number of incoming and the number of outgoing lanes.
+
+## 3. Grid and Cells
+
+This is a sample grid of (500m X 500m) and each cell is (100m X 100m). Initially no cell has any element placed.
+![](https://github.com/AugmentedDesignLab/junction-art/blob/master/docs/images/grid.PNG)
+
+
 
