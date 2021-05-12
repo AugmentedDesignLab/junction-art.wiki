@@ -18,5 +18,5 @@ A direction intersection is defined by four direction quadrants (top is North, l
 The conversion tool is based one invariant in the intersections: **no two incident roads ever overlap.**
 
 The process is shown here:
-![](https://github.com/AugmentedDesignLab/junction-art/master/docs/images/direction-intersection-all.PNG)
+![](https://github.com/AugmentedDesignLab/junction-art/blob/master/docs/images/direction-intersection-all.PNG)
 
