@@ -30,12 +30,12 @@ This is a sample grid of (500m X 500m) and each cell is (100m X 100m). Initially
 
 ## 4. Apply WFC
 
-_Shannon entropy_: **higher the entropy, higher the uncertainty**. In this case, we tag entropy to each of the cell. At some point during the map generation process, some cells have elements assigned, and some still empty. A cell with an element puts some constraints on its adjacent cell. So, the cell reduces entropy (==uncertainty) of its adjacent cells.
+**_Entropy and entropy propagation:_** **higher the entropy, higher the uncertainty**. In this case, we tag entropy to each of the cell. At some point during the map generation process, some cells have elements assigned, and some still empty. A cell with an element puts some constraints on its adjacent cell. So, the cell reduces entropy (==uncertainty) of its adjacent cells.
 
 We initialize the cells with an entropy value of 8. Once a placement is done in a cell, the entropies of the surrounding cells decrease by 1. 
 
 ![](https://github.com/AugmentedDesignLab/junction-art/blob/master/docs/images/wfc-process.PNG)
 
-A placement also adds a constraint on the possible configurations of Direction Intersections in the empty cells around it. For example, if a cell has an intersection that has 1 incoming lane in its top quadrant, the cell on top must have an intersection that has at least 1 outgoing lane in its bottom quadrant. So, the invariant of the algorithm is - adjacent cells must have compatible elements (either intersections or empty spaces). Empty spaces are compatible with any elements.
+**_Element compatibility:_** A placement also adds a constraint on the possible configurations of Direction Intersections in the empty cells around it. For example, if a cell has an intersection that has 1 incoming lane in its top quadrant, the cell on top must have an intersection that has at least 1 outgoing lane in its bottom quadrant. So, the invariant of the algorithm is - adjacent cells must have compatible elements (either intersections or empty spaces). Empty spaces are compatible with any elements. In the figure below, A cannot be placed on top of B, but the reverse is a valid placement.
 
 ![](https://github.com/AugmentedDesignLab/junction-art/blob/master/docs/images/cell-compatibility.PNG)
