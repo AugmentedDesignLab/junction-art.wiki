@@ -55,3 +55,5 @@ At each step, **a new placement is done by the following process**:
 ## 6 Placing intersections
 
 Now, the output of the previous process is the cell positions of each Direction Intersection. In this step, we place the intersection corresponding to a cell in the middle of the cell.
+
+## Connecting intersections
