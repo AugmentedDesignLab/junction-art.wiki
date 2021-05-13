@@ -34,6 +34,8 @@ _Shannon entropy_: **higher the entropy, higher the uncertainty**. In this case,
 
 We initialize the cells with an entropy value of 8. Once a placement is done in a cell, the entropies of the surrounding cells decrease by 1. 
 
+![](https://github.com/AugmentedDesignLab/junction-art/blob/master/docs/images/wfc-process.PNG)
+
 A placement also adds a constraint on the possible configurations of Direction Intersections in the empty cells around it. For example, if a cell has an intersection that has 1 incoming lane in its top quadrant, the cell on top must have an intersection that has at least 1 outgoing lane in its bottom quadrant. So, the invariant of the algorithm is - adjacent cells must have compatible elements (either intersections or empty spaces). Empty spaces are compatible with any elements.
 
-![](https://github.com/AugmentedDesignLab/junction-art/blob/master/docs/images/wfc-process.PNG)
+![](https://github.com/AugmentedDesignLab/junction-art/blob/master/docs/images/cell-compatibility.PNG)
