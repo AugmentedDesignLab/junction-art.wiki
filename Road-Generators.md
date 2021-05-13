@@ -39,3 +39,12 @@ We initialize the cells with an entropy value of 8. Once a placement is done in 
 **_Element compatibility:_** A placement also adds a constraint on the possible configurations of Direction Intersections in the empty cells around it. For example, if a cell has an intersection that has 1 incoming lane in its top quadrant, the cell on top must have an intersection that has at least 1 outgoing lane in its bottom quadrant. So, the invariant of the algorithm is - adjacent cells must have compatible elements (either intersections or empty spaces). Empty spaces are compatible with any elements. In the figure below, A cannot be placed on top of B, but the reverse is a valid placement.
 
 ![](https://github.com/AugmentedDesignLab/junction-art/blob/master/docs/images/cell-compatibility.PNG)
+
+So, the WFC process takes a grid and a set of Direction Intersections as an input. And it continues to place intersections in the grid cells until of the conditions are met:
+1. No more intersections to place.
+2. No more empty cells.
+3. Maximum tries reached.
+
+At each step, a new placement is done by the following process:
+
+1. 
