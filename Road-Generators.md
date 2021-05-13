@@ -45,6 +45,9 @@ So, the WFC process takes a grid and a set of Direction Intersections as an inpu
 2. No more empty cells.
 3. Maximum tries reached.
 
-At each step, a new placement is done by the following process:
+At each step, **a new placement is done by the following process**:
 
-1. 
+1. Find the empty cell with the minimum entropy. But there are multiple such cells, choose one randomly.
+2. Find the set of compatible intersections for the cell. Each of these candidates is compatible with the elements of the adjacent 8 cells.
+3. Place one of the candidate intersections in the cell.
+4. Decrease the entropy of each adjacent empty cell by 1.
