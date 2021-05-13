@@ -6,9 +6,8 @@
 2. Convert intersection to Direction Intersections by identifying incident roads in direction quadrants (top is North, left is West, bot is South, right is East)
 3. Create a grid and cells of it.
 4. Apply WFC to fill cells with Direction Intersections
-5. Get Direction Intersection positions based on the cell placement.
-6. Adjust the original intersections' positions based on their direction counterparts' positions. **- to do**
-7. Connect incident roads based on their placement on the direction quadrant **- to do**
+5. Adjust the original intersections' positions based on their direction counterparts' positions. **- to do**
+6. Connect incident roads based on their placement on the direction quadrant **- to do**
 
 
 ## 2. Intersections -> Direction Intersections:
@@ -52,3 +51,7 @@ At each step, **a new placement is done by the following process**:
 4. Decrease the entropy of each adjacent empty cell by 1.
 
 ![](https://github.com/AugmentedDesignLab/junction-art/blob/master/docs/images/wfc-process.PNG)
+
+## 6 Placing intersections
+
+Now, the output of the previous process is the cell positions of each Direction Intersection. In this step, we place the intersection corresponding to a cell in the middle of the cell.
