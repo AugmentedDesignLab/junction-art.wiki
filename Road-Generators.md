@@ -56,4 +56,8 @@ At each step, **a new placement is done by the following process**:
 
 Now, the output of the previous process is the cell positions of each Direction Intersection. In this step, we place the intersection corresponding to a cell in the middle of the cell.
 
+One idea would be to keep the positions of each intersection fixed, and create new connection roads, and export everything to a single OpenDRIVE file. Another idea would be to create geo-connection roads between adjacent intersections which hold the intersection together and then readjust everything.
+
 ## Connecting intersections
+
+From direction quadrants, we identify the incident roads to be connected in adjacent cells. There are some cases where 2 or more roads may lead into one. We need to solve that
